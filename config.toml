@@ -18,14 +18,9 @@ api_token = ""
 # Set to true to preview changes without modifying anything.
 dry_run = false
 
-# Uncomment to override the fallback mirror base URL.
-# Default: https://hagezi-mirror.dnsbunker.org/controld
-# Only needed if you host your own mirror or the default changes.
-# hagezi_mirror_base = "https://hagezi-mirror.dnsbunker.org/controld"
-
 [profiles]
 # Exact names of your ControlD profiles (case-sensitive).
-names = ["Tesla", "Kids", "Friends", "Adults"]
+names = ["Proxy", "Extreme", "Extreme for Windows", "Extreme Proxy", "Hardened"]
 
 # =============================================================================
 # FOLDER DEFINITIONS
@@ -35,11 +30,16 @@ names = ["Tesla", "Kids", "Friends", "Adults"]
 # =============================================================================
 
 [folders]
-"Badware Hoster"         = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/badware-hoster-folder.json"
-"Most Abused TLDs"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-combined-folder.json"
-"No Safesearch Support"  = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/nosafesearch-folder.json"
-"Referral Allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/referral-allow-folder.json"
-"META Tracker Allow"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/meta-tracker-allow-folder.json"
+"Apple Tracker"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-apple-folder.json"
+"Badware Hoster"      = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/badware-hoster-folder.json"
+"Known Issues allow"  = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/ultimate-known_issues-allow-folder.json"
+"LG webOS Tracker"    = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-lgwebos-folder.json"
+"Microsoft Tracker"   = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-microsoft-folder.json"
+"Referral"            = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/referral-allow-folder.json"
+"Samsung Tracker"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-samsung-folder.json"
+"Spam IDNs"           = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-idns-folder.json"
+"Spam TLDs allow"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-allow-folder.json"
+"Spam TLDs"           = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-folder.json"
 
 # =============================================================================
 # PROFILE → FOLDER MAPPINGS
@@ -49,22 +49,8 @@ names = ["Tesla", "Kids", "Friends", "Adults"]
 # =============================================================================
 
 [profile_folders]
-Tesla   = ["Badware Hoster", "Most Abused TLDs"]
-Kids    = [
-  "Badware Hoster",
-  "Most Abused TLDs",
-  "No Safesearch Support",
-  "Referral Allow"
-]
-Friends = [
-  "Badware Hoster",
-  "Most Abused TLDs",
-  "Referral Allow",
-  "META Tracker Allow"
-]
-Adults  = [
-  "Badware Hoster",
-  "Most Abused TLDs",
-  "Referral Allow",
-  "META Tracker Allow"
-]
+"Proxy"   = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "Samsung Tracker", "Apple Tracker"]
+"Extreme" = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "Samsung Tracker", "Apple Tracker"]
+"Extreme Proxy" = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "Samsung Tracker", "Apple Tracker"]
+"Extreme for Windows"  = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "Microsoft Tracker", "Apple Tracker"]
+"Hardened"  = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "LG webOS Tracker", "Samsung Tracker", "Apple Tracker"]
