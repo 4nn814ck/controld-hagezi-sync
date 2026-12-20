@@ -1,4 +1,4 @@
-name: Check and Sync HaGeZi to ControlD
+name: ControlD Sync
 
 on:
   schedule:
