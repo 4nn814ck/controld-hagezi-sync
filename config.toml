@@ -20,7 +20,7 @@ dry_run = false
 
 [profiles]
 # Exact names of your ControlD profiles (case-sensitive).
-names = ["Proxy", "Extreme", "Extreme for Windows", "Extreme Proxy", "Hardened"]
+names = ["Proxy", "Extreme", "Extreme Proxy", "Hardened"]
 
 # =============================================================================
 # FOLDER DEFINITIONS
@@ -49,8 +49,7 @@ names = ["Proxy", "Extreme", "Extreme for Windows", "Extreme Proxy", "Hardened"]
 # =============================================================================
 
 [profile_folders]
-"Proxy"   = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "Samsung Tracker", "Apple Tracker"]
-"Extreme" = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "Samsung Tracker", "Apple Tracker"]
-"Extreme Proxy" = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "Samsung Tracker", "Apple Tracker"]
-"Extreme for Windows"  = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "Microsoft Tracker", "Apple Tracker"]
-"Hardened"  = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "LG webOS Tracker", "Samsung Tracker", "Apple Tracker"]
+"Proxy"   = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs"]
+"Extreme" = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs"]
+"Extreme Proxy" = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs"]
+"Hardened"  = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "LG webOS Tracker"]
