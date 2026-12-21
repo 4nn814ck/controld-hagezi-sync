@@ -63,7 +63,7 @@ names = ["Proxy", "Extreme", "Extreme Proxy", "Hardened"]
 # =============================================================================
 
 [profile_folders]
-"Proxy"   = ["Badware Hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
-"Extreme" = ["Badware Hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
-"Extreme Proxy" = ["Badware Hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
-"Hardened"  = ["Badware Hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined", "Native tracker lgwebos"]
+"Proxy"   = ["Badware hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
+"Extreme" = ["Badware hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
+"Extreme Proxy" = ["Badware hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
+"Hardened"  = ["Badware hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined", "Native tracker lgwebos"]
