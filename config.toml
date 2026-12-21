@@ -30,16 +30,30 @@ names = ["Proxy", "Extreme", "Extreme Proxy", "Hardened"]
 # =============================================================================
 
 [folders]
-"Apple Tracker"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-apple-folder.json"
-"Badware Hoster"      = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/badware-hoster-folder.json"
-"Known Issues allow"  = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/ultimate-known_issues-allow-folder.json"
-"LG webOS Tracker"    = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-lgwebos-folder.json"
-"Microsoft Tracker"   = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-microsoft-folder.json"
-"Referral"            = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/referral-allow-folder.json"
-"Samsung Tracker"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-samsung-folder.json"
-"Spam IDNs"           = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-idns-folder.json"
-"Spam TLDs allow"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-allow-folder.json"
-"Spam TLDs"           = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-folder.json"
+"Apple private relay allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/apple-private-relay-allow-folder.json"
+"Badware hoster" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/badware-hoster-folder.json"
+"Meta tracker allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/meta-tracker-allow-folder.json"
+"Microsoft allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/microsoft-allow-folder.json"
+"Native tracker amazon" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-amazon-folder.json"
+"Native tracker apple" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-apple-folder.json"
+"Native tracker huawei" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-huawei-folder.json"
+"Native tracker lgwebos" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-lgwebos-folder.json"
+"Native tracker microsoft" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-microsoft-folder.json"
+"Native tracker oppo realme" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-oppo-realme-folder.json"
+"Native tracker roku" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-roku-folder.json"
+"Native tracker samsung" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-samsung-folder.json"
+"Native tracker tiktok aggressive" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-tiktok-aggressive-folder.json"
+"Native tracker tiktok" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-tiktok-folder.json"
+"Native tracker vivo" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-vivo-folder.json"
+"Native tracker xiaomi" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/native-tracker-xiaomi-folder.json"
+"Nosafesearch" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/nosafesearch-folder.json"
+"Referral allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/referral-allow-folder.json"
+"Spam idns" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-idns-folder.json"
+"Spam tlds allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-allow-folder.json"
+"Spam tlds combined" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-combined-folder.json"
+"Spam tlds light" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-light-folder.json"
+"Spam tlds" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-folder.json"
+"Ultimate known issues allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/ultimate-known_issues-allow-folder.json"
 
 # =============================================================================
 # PROFILE → FOLDER MAPPINGS
@@ -49,7 +63,7 @@ names = ["Proxy", "Extreme", "Extreme Proxy", "Hardened"]
 # =============================================================================
 
 [profile_folders]
-"Proxy"   = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs"]
-"Extreme" = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs"]
-"Extreme Proxy" = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs"]
-"Hardened"  = ["Badware Hoster", "Known Issues allow", "Referral", "Spam IDNs", "Spam TLDs allow", "Spam TLDs", "LG webOS Tracker"]
+"Proxy"   = ["Badware Hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
+"Extreme" = ["Badware Hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
+"Extreme Proxy" = ["Badware Hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined"]
+"Hardened"  = ["Badware Hoster", "Ultimate known issues allow", "Referral allow", "Spam idns", "Spam tlds combined", "Native tracker lgwebos"]
